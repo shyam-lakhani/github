@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+}
+
+#Heading1{
+    font-family: "Oswald", sans-serif;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 4rem;
+}
+
+.search{
+    width: 45%;
+    display: flex;
+    justify-content: center;
+}
+
+#inpSearch{
+    width: 100%;
+    padding: 0.5rem 1rem;
+    border: 2px solid black;
+    border-top-left-radius: 10px;
+    
+}
+
+#inpSearch input:focus{
+    outline: none;
+}
+
+#search-btn{
+    padding: 0.5rem 1rem;
+    border: 2px solid black;
+    border-bottom-right-radius: 10px;
+    transition: 0.2s;
+
+}
+
+#search-btn:hover{
+    background-color:  #56beff;
+    cursor: pointer;
+}
+
+.avatar img {
+    height: 5rem;
+    width: auto;
+    border-radius: 50%;
+}
+
+.profile-box{
+    width: 75%;
+    height: auto;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.4);
+    transition: 0.5s;
+}
+
+.profile-box:hover{
+    transform: scale(1.02);
+}
+
+.top-section {
+    display: flex;
+    justify-content: space-between;
+    font-family: "Poppins", sans-serif;
+}
+
+.left{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+#name{
+    font-weight: 500;
+}
+
+.about{
+    margin-top: 1rem;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.2rem;
+}
+
+.bottom-section{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.2rem;
+}
+
+.primary-btn button{
+    padding: 0.5rem;
+    border-radius: 10px;
+    border: none;
+    background-color: #777777;
+    color: white;
+    transition: 0.5s;
+}
+
+.primary-btn button:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+    box-shadow: 0 0 1rem rgba(0,0,0,0.10);
+}
+
+.profileCointainer{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
